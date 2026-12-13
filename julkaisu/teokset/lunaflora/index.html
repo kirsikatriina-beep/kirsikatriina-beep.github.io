@@ -136,6 +136,7 @@ em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
 <meta property="og:image:height" content="1124">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:locale:alternate" content="en_GB">
+<script data-goatcounter="https://kirsikatriina.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <div class="site">
@@ -234,6 +235,7 @@ function show(i,mode="replace"){
  const w=WORKS[nums[cur]];
  if(mode==="push")history.pushState({grid:true},"",w.path);
  if(mode==="replace")history.replaceState(history.state,"",w.path);
+ if(mode!=="restore")window.goatcounter?.count?.({path:w.path,title:w.title});
  document.title=w.title;
  lbImg.src=w.src;
  lbImg.alt=w.alt;
