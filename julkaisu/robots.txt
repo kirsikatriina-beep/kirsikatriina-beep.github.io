@@ -4,4 +4,8 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: GPTBot
+Disallow: /
+
 Sitemap: https://kirsimontell.com/sitemap.xml
+Sitemap: https://kirsimontell.com/sitemap-images.xml

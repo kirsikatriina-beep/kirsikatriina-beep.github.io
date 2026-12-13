@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kirsi Montell – Visual Artist</title>
-<meta name="description" content="Works, exhibitions and contact details for Helsinki-based visual artist Kirsi Montell.">
+<title>Kirsi Montell – Visual Artist in Helsinki</title>
+<meta name="description" content="Explore paintings, cyanotypes and prints by Helsinki-based visual artist Kirsi Montell, along with exhibitions and contact details.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -55,7 +55,7 @@ h2{margin:0}
 .more{font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
 
 .works{columns:3 260px;column-gap:24px}
-.works button{display:block;width:100%;margin:0 0 24px;break-inside:avoid;background:var(--slot)}
+.works a{display:block;width:100%;margin:0 0 24px;break-inside:avoid;background:var(--slot)}
 .works img{width:100%;height:auto}
 
 .cv{max-width:880px}
@@ -79,6 +79,10 @@ footer p{margin:0}
 footer div{display:flex;flex-wrap:wrap;gap:12px 24px}
 
 dialog{border:0;padding:0;max-width:100vw;max-height:100vh;width:100vw;height:100vh;background:rgba(255,255,255,.97)}
+#lb{outline:none;overscroll-behavior:contain}
+#lb:not(:has(.is-zoomed)){touch-action:pinch-zoom}
+#lb button{-webkit-tap-highlight-color:transparent}
+#lb button:focus-visible{outline:1px solid var(--mute);outline-offset:-3px;border-radius:50%}
 dialog[open]{display:flex;flex-direction:column;justify-content:center}
 .lb-bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;font-size:15px;color:var(--mute)}
 .lb-bar button,.lb-nav button{min-height:44px;min-width:44px}
@@ -90,7 +94,7 @@ dialog[open]{display:flex;flex-direction:column;justify-content:center}
 #lb-prev::before{transform:translateX(3px) rotate(-135deg)}
 #lb-close:hover,.lb-nav button:hover{opacity:1;background:none}
 .lb-frame{flex:0 1 auto;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:0;padding:52px clamp(4px,2vw,20px) 0}
-.lb-stage{grid-area:1/2;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:0;touch-action:pan-y pinch-zoom}
+.lb-stage{grid-area:1/2;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:0;touch-action:pinch-zoom}
 .lb-stage img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;cursor:zoom-in}
 .lb-stage.is-zoomed{display:block;height:calc(100dvh - 170px);overflow:auto;touch-action:auto;overscroll-behavior:contain}
 .lb-stage.is-zoomed img{display:block;max-width:none;max-height:none;height:auto;margin-inline:auto;cursor:zoom-out}
@@ -101,18 +105,32 @@ dialog[open]{display:flex;flex-direction:column;justify-content:center}
 #lb-prev{grid-area:1/1}
 #lb-next{grid-area:1/3}
 em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
+.home-title{display:contents;font:inherit}
 </style>
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Kirsi Montell">
-<meta property="og:title" content="Kirsi Montell – Visual Artist">
-<meta property="og:description" content="Works, exhibitions and contact details for Helsinki-based visual artist Kirsi Montell.">
-<meta property="og:locale" content="en_GB">
-<meta property="og:url" content="https://kirsimontell.com/en/">
-<meta property="og:image" content="https://kirsimontell.com/kuvat/teos-05.jpg">
-<meta property="og:image:alt" content="Artwork by Kirsi Montell">
+<meta name="author" content="Kirsi Montell">
+<link rel="license" href="/en/copyright/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kirsi Montell – Visual Artist in Helsinki">
+<meta name="twitter:description" content="Explore paintings, cyanotypes and prints by Helsinki-based visual artist Kirsi Montell, along with exhibitions and contact details.">
+<meta name="twitter:image" content="https://kirsimontell.com/kuvat/teos-05.jpg">
+<meta name="twitter:image:alt" content="Two blue artworks, each showing a light-coloured pillow">
+<link rel="alternate" hreflang="x-default" href="https://kirsimontell.com/">
 <link rel="canonical" href="https://kirsimontell.com/en/">
 <link rel="alternate" hreflang="fi" href="https://kirsimontell.com/">
 <link rel="alternate" hreflang="en" href="https://kirsimontell.com/en/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://kirsimontell.com/en/","name":"Kirsi Montell – Visual Artist in Helsinki","description":"Explore paintings, cyanotypes and prints by Helsinki-based visual artist Kirsi Montell, along with exhibitions and contact details.","inLanguage":"en","isPartOf":{"@type":"WebSite","@id":"https://kirsimontell.com/#website","name":"Kirsi Montell","url":"https://kirsimontell.com/","inLanguage":["fi","en"],"publisher":{"@id":"https://kirsimontell.com/info/#kirsi-montell"}},"@id":"https://kirsimontell.com/en/#webpage","author":{"@id":"https://kirsimontell.com/info/#kirsi-montell"},"primaryImageOfPage":{"@type":"ImageObject","@id":"https://kirsimontell.com/kuvat/teos-05.jpg#image","contentUrl":"https://kirsimontell.com/kuvat/teos-05.jpg","description":"Two blue artworks, each showing a light-coloured pillow","license":"https://kirsimontell.com/en/copyright/","acquireLicensePage":"https://kirsimontell.com/en/copyright/"},"about":{"@type":"Person","@id":"https://kirsimontell.com/info/#kirsi-montell","name":"Kirsi Montell","url":"https://kirsimontell.com/en/about/","sameAs":["https://www.instagram.com/kirsi.montell/"],"givenName":"Kirsi","familyName":"Montell","jobTitle":"Visual artist","workLocation":{"@type":"City","name":"Helsinki","containedInPlace":{"@type":"Country","name":"Finland"}}}}</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kirsi Montell">
+<meta property="og:title" content="Kirsi Montell – Visual Artist in Helsinki">
+<meta property="og:description" content="Explore paintings, cyanotypes and prints by Helsinki-based visual artist Kirsi Montell, along with exhibitions and contact details.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://kirsimontell.com/en/">
+<meta property="og:image" content="https://kirsimontell.com/kuvat/teos-05.jpg">
+<meta property="og:image:alt" content="Two blue artworks, each showing a light-coloured pillow">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="2000">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:locale:alternate" content="fi_FI">
 </head>
 <body>
 <div class="site">
@@ -120,7 +138,7 @@ em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
 <aside>
   <div class="top">
     <div class="brand">
-      <a class="name" href="/en/">Kirsi<br>Montell</a>
+      <h1 class="home-title"><a class="name" href="/en/">Kirsi<br>Montell</a></h1>
       <p class="role" data-i="role">Visual artist, Helsinki</p>
     </div>
     <div class="lang" role="group" aria-label="Language">
@@ -139,7 +157,7 @@ em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
 
 <main>
 <section class="page" id="etusivu" aria-label="Home">
-    <a href="/en/works/"><img class="hero" fetchpriority="high" src="/kuvat/teos-05.jpg" width="1600" height="2000" alt="Two blue artworks, each showing a light-coloured pillow" data-alt></a>
+    <a href="/en/works/"><img class="hero" fetchpriority="high" srcset="/kuvat/teos-05-pieni.jpg 800w, /kuvat/teos-05.jpg 1600w" sizes="(max-width:640px) calc(100vw - 40px), 800px" src="/kuvat/teos-05.jpg" width="1600" height="2000" alt="Two blue artworks, each showing a light-coloured pillow" data-alt></a>
     <section class="news" aria-labelledby="ajank">
       <h2 id="ajank" data-i="latest">Recent exhibitions</h2>
       <div class="row">
@@ -157,7 +175,7 @@ em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
 </main>
 
 <footer>
-  <p>© 2026 Kirsi Montell</p>
+  <p>© 2026 Kirsi Montell. <a style="color:inherit;text-decoration:none" href="/en/copyright/" data-i="rights">All rights reserved.</a></p>
   <div>
     <a href="mailto:kirsi.montell@gmail.com">kirsi.montell@gmail.com</a>
     <a href="https://www.instagram.com/kirsi.montell/">Instagram</a>
@@ -166,6 +184,6 @@ em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
 
 </div>
 
-<script>const destination=({"teokset": "/en/works/", "nayttelyt": "/en/exhibitions/", "info": "/en/about/"})[location.hash.slice(1)];if(typeof destination==="string")location.replace(destination);</script>
+<script>const destination=({"teokset":"/en/works/","nayttelyt":"/en/exhibitions/","info":"/en/about/"})[location.hash.slice(1)];if(typeof destination==="string")location.replace(destination);</script>
 </body>
 </html>
