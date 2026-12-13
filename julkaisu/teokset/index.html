@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teokset – Kirsi Montell</title>
+<meta name="description" content="Tutustu kuvataiteilija Kirsi Montellin teoksiin kuvagalleriassa.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#161616;--mute:#5E5E5A;--rule:#E2E1DD;--slot:#EEEDEA;--accent:#B4361F;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)} a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+
+.site{max-width:1440px;margin:0 auto;padding:40px 48px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+@media(max-width:640px){.site{padding:24px 20px 0;gap:32px}}
+
+aside{flex:1 1 220px;display:flex;flex-direction:column;gap:40px}
+.brand{display:flex;flex-direction:column;gap:8px}
+.name{font-family:"EB Garamond",Georgia,serif;font-size:34px;line-height:1.05;font-weight:400;letter-spacing:0;text-decoration:none;margin:0}
+.role{margin:0;font-size:15px;color:var(--mute)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+nav a{display:flex;align-items:center;min-height:44px;font-size:17px;text-decoration:none}
+nav a[aria-current="page"]{color:var(--accent)}
+.lang{display:flex;gap:4px;font-size:15px}
+.lang a{display:inline-grid;place-items:center;text-decoration:none;min-height:44px;min-width:44px;color:var(--mute)}
+.lang a[aria-current="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){
+  aside{flex-basis:100%;gap:16px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  nav ul{flex-direction:row;flex-wrap:wrap;gap:0 20px}
+}
+
+main{flex:999 1 560px;min-width:0}
+.page{display:flex;flex-direction:column;gap:64px}
+h1.page-title{margin:0;font-family:"EB Garamond",Georgia,serif;font-size:40px;font-weight:400;line-height:1.1}
+h2{margin:0}
+
+.hero{width:auto;max-width:100%;height:auto;max-height:78vh}
+
+.news h2{font-family:"EB Garamond",Georgia,serif;font-size:28px;font-weight:400;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:20px 0;border-top:1px solid var(--rule)}
+.row:last-of-type{border-bottom:1px solid var(--rule)}
+.row .date{margin:0;flex:0 0 120px;font-size:15px;color:var(--mute)}
+.row .body{flex:1 1 320px;display:flex;flex-direction:column;gap:4px}
+.row .body p{margin:0}
+.row .t{font-family:"EB Garamond",Georgia,serif;font-size:20px}
+.row .s{font-size:15px;color:var(--mute)}
+.more{font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+
+.works{columns:3 260px;column-gap:24px}
+.works button{display:block;width:100%;margin:0 0 24px;break-inside:avoid;background:var(--slot)}
+.works img{width:100%;height:auto}
+
+.cv{max-width:880px}
+.list h2{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.list ul{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:24px;padding:12px 0;border-top:1px solid var(--rule)}
+.list li:last-child{border-bottom:1px solid var(--rule)}
+.list .y{flex:0 0 96px;color:var(--mute)}
+.list .sub{display:block;color:var(--mute);font-size:15px}
+
+.info-grid{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start}
+.portrait{flex:1 1 240px;max-width:320px;width:auto;height:auto}
+.info-text{flex:1 1 360px;min-width:0;max-width:620px;display:flex;flex-direction:column;gap:40px}
+.kicker{margin:0;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lead{margin:0;font-size:17px;line-height:1.7}
+.contact .y{flex:0 0 120px}
+.contact li{flex-wrap:wrap;gap:4px 24px}
+
+footer{flex:1 1 100%;border-top:1px solid var(--rule);padding:24px 0 40px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:var(--mute)}
+footer p{margin:0}
+footer div{display:flex;flex-wrap:wrap;gap:12px 24px}
+
+dialog{border:0;padding:0;max-width:100vw;max-height:100vh;width:100vw;height:100vh;background:rgba(255,255,255,.97)}
+dialog[open]{display:flex;flex-direction:column;justify-content:center}
+.lb-bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;font-size:15px;color:var(--mute)}
+.lb-bar button,.lb-nav button{min-height:44px;min-width:44px}
+#lb-close,.lb-nav button{display:grid;place-items:center;color:var(--ink);font-size:0;background:none;border:0;border-radius:0;width:44px;height:44px;padding:0;opacity:.7}
+#lb-close{position:absolute;z-index:1;top:var(--close-y,8px);left:var(--close-x,calc(100% - 64px))}
+#lb-close::before,#lb-close::after{content:"";position:absolute;top:50%;left:50%;width:20px;height:1.5px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
+#lb-close::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.lb-nav button::before{content:"";width:14px;height:14px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:translateX(-3px) rotate(45deg)}
+#lb-prev::before{transform:translateX(3px) rotate(-135deg)}
+#lb-close:hover,.lb-nav button:hover{opacity:1;background:none}
+.lb-frame{flex:0 1 auto;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:0;padding:52px clamp(4px,2vw,20px) 0}
+.lb-stage{grid-area:1/2;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:0;touch-action:pan-y pinch-zoom}
+.lb-stage img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;cursor:zoom-in}
+.lb-stage.is-zoomed{display:block;height:calc(100dvh - 170px);overflow:auto;touch-action:auto;overscroll-behavior:contain}
+.lb-stage.is-zoomed img{display:block;max-width:none;max-height:none;height:auto;margin-inline:auto;cursor:zoom-out}
+.lb-nav{display:contents}
+.lb-cap{margin:0 auto;padding:10px 0 20px;width:var(--cap-w,auto);max-width:calc(100% - 40px);text-align:left;display:flex;flex-direction:column;gap:2px;font:15px/1.45 "DM Sans",system-ui,sans-serif;color:var(--mute)}
+.lb-cap .t{color:var(--ink)}
+.lb-cap:empty{display:none}
+#lb-prev{grid-area:1/1}
+#lb-next{grid-area:1/3}
+em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kirsi Montell">
+<meta property="og:title" content="Teokset – Kirsi Montell">
+<meta property="og:description" content="Tutustu kuvataiteilija Kirsi Montellin teoksiin kuvagalleriassa.">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:url" content="https://kirsimontell.com/teokset/">
+<meta property="og:image" content="https://kirsimontell.com/kuvat/teos-05.jpg">
+<meta property="og:image:alt" content="Kirsi Montellin teos">
+<link rel="canonical" href="https://kirsimontell.com/teokset/">
+<link rel="alternate" hreflang="fi" href="https://kirsimontell.com/teokset/">
+<link rel="alternate" hreflang="en" href="https://kirsimontell.com/en/works/">
+</head>
+<body>
+<div class="site">
+
+<aside>
+  <div class="top">
+    <div class="brand">
+      <a class="name" href="/">Kirsi<br>Montell</a>
+      <p class="role" data-i="role">Kuvataiteilija, Helsinki</p>
+    </div>
+    <div class="lang" role="group" aria-label="Kieli">
+      <a href="/teokset/" aria-current="true">FI</a>
+      <a href="/en/works/">EN</a>
+    </div>
+  </div>
+  <nav aria-label="Päävalikko">
+    <ul>
+      <li><a href="/teokset/" aria-current="page" data-i="navWorks">Teokset</a></li>
+      <li><a href="/nayttelyt/" data-i="navCv">Näyttelyt ja CV</a></li>
+      <li><a href="/info/" data-i="navInfo">Info ja yhteystiedot</a></li>
+    </ul>
+  </nav>
+</aside>
+
+<main>
+<section class="page" id="teokset" aria-labelledby="h-teokset">
+    <h1 class="page-title" id="h-teokset" data-i="navWorks">Teokset</h1>
+    <div class="works" id="works"><button type="button" data-n="0"><img src="/kuvat/teos-23-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="1"><img src="/kuvat/teos-15-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="2"><img src="/kuvat/teos-13-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="3"><img src="/kuvat/teos-31-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="4"><img src="/kuvat/teos-18-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="5"><img src="/kuvat/teos-07-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="6"><img src="/kuvat/teos-26-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="7"><img src="/kuvat/teos-01-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="8"><img src="/kuvat/teos-12-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="9"><img src="/kuvat/teos-32-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="10"><img src="/kuvat/teos-04-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="11"><img src="/kuvat/teos-22-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="12"><img src="/kuvat/teos-21-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="13"><img src="/kuvat/teos-30-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="14"><img src="/kuvat/teos-10-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="15"><img src="/kuvat/teos-11-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="16"><img src="/kuvat/teos-20-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="17"><img src="/kuvat/teos-16-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="18"><img src="/kuvat/teos-08-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="19"><img src="/kuvat/teos-24-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="20"><img src="/kuvat/teos-25-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="21"><img src="/kuvat/teos-19-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="22"><img src="/kuvat/teos-17-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="23"><img src="/kuvat/teos-03-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="24"><img src="/kuvat/teos-29-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="25"><img src="/kuvat/teos-09-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="26"><img src="/kuvat/teos-02-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="27"><img src="/kuvat/teos-27-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="28"><img src="/kuvat/teos-28-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button><button type="button" data-n="29"><img src="/kuvat/teos-14-pieni.jpg" alt="Kirsi Montellin teos" loading="lazy" decoding="async"></button></div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Kirsi Montell</p>
+  <div>
+    <a href="mailto:kirsi.montell@gmail.com">kirsi.montell@gmail.com</a>
+    <a href="https://www.instagram.com/kirsi.montell/">Instagram</a>
+  </div>
+</footer>
+
+</div>
+
+<dialog id="lb" aria-label="Teoskuva">
+  <div class="lb-bar"><span id="lb-count"></span><button id="lb-close" type="button" aria-label="Sulje" data-label="close">×</button></div>
+  <div class="lb-frame">
+  <div class="lb-stage"><img id="lb-img" alt="" role="button" tabindex="0" aria-pressed="false" aria-label="Zoomaa kuvaa" data-label="zoom"></div>
+  <div class="lb-nav"><button id="lb-prev" type="button" aria-label="Edellinen" data-label="prev">←</button><button id="lb-next" type="button" aria-label="Seuraava" data-label="next">→</button></div>
+  </div>
+  <p class="lb-cap" id="lb-cap" aria-live="polite"></p>
+</dialog>
+
+<script>
+{
+const T={
+ fi:{role:"Kuvataiteilija, Helsinki",navWorks:"Teokset",navCv:"Näyttelyt ja CV",navInfo:"Info ja yhteystiedot",latest:"Viimeisimmät näyttelyt",solo:"Yksityisnäyttely",group:"Ryhmänäyttely",more:"Kaikki näyttelyt",solos:"Yksityisnäyttelyt",groups:"Ryhmänäyttelyt",edu:"Koulutus",work:"Työkokemus",
+  ma:"Taiteen maisteri, Lapin yliopisto, Rovaniemi",major:"Pääaine: Kuvataidekasvatus. Sivuaineet: Kuvataide ja taidehistoria",
+  w1:"Kuvataiteen lehtori, Vartiokylän yläasteen koulu, Helsingin kaupunki",w2:"Kuvataiteen tuntiopettaja, Sakarinmäen peruskoulu, Helsingin kaupunki",w3:"Sijaisopettaja useissa peruskouluissa, Helsingin kaupunki",w4:"Kuvataideopettaja (kuvataiteen, arkkitehtuurin ja käsityön opetus), Oulun taidekoulu, Oulun kaupunki",
+  intro:"Esittely",contact:"Yhteystiedot",email:"Sähköposti",close:"Sulje",zoom:"Zoomaa kuvaa",prev:"Edellinen",next:"Seuraava",alt:"Kirsi Montellin teos",lang:"Kieli",nav:"Päävalikko",lb:"Teoskuva",
+  bio:"Kirsi Montell (os. Myllykoski) on helsinkiläinen kuvataiteilija, kuvataideopettaja ja taiteen maisteri. Hänen keskeisiä tekniikoitaan ovat akryylimaalaus, syanotypia ja metalligrafiikka. Hän kokeilee ja yhdistelee materiaaleja intuitiivisesti. Montellin teoksissa abstrakti ja esittävä kohtaavat, ja värinkäyttö on usein rikasta ja kerroksellista."},
+ en:{role:"Visual artist, Helsinki",navWorks:"Works",navCv:"Exhibitions and CV",navInfo:"Info and contact",latest:"Recent exhibitions",solo:"Solo exhibition",group:"Group exhibition",more:"All exhibitions",solos:"Solo exhibitions",groups:"Group exhibitions",edu:"Education",work:"Work experience",
+  ma:"Master of Arts, University of Lapland, Rovaniemi",major:"Major: Art education. Minors: Visual arts and art history",
+  w1:"Lecturer in visual arts, Vartiokylä lower secondary school, City of Helsinki",w2:"Part-time visual arts teacher, Sakarinmäki comprehensive school, City of Helsinki",w3:"Substitute teacher in several comprehensive schools, City of Helsinki",w4:"Art teacher (visual arts, architecture and crafts), Oulu Art School, City of Oulu",
+  intro:"About",contact:"Contact",email:"Email",close:"Close",zoom:"Zoom image",prev:"Previous",next:"Next",alt:"Artwork by Kirsi Montell",lang:"Language",nav:"Main menu",lb:"Artwork image",
+  bio:"Kirsi Montell (née Myllykoski) is a Helsinki-based visual artist and art educator with a Master of Arts degree. She works primarily in acrylic painting, cyanotype and intaglio printmaking, taking an intuitive approach to experimenting with and combining materials. Her work brings together abstract and representational forms, and her use of colour is often rich and layered."}
+};
+const WORKS={"01": {"t": "Unelma talvipuutarhasta", "y": "2025", "m": "akvatinta", "s": "29 × 24 cm"}, "02": {"t": "Lunaflora", "y": "2024", "m": "syanotypia", "s": "21 × 30 cm"}, "03": {"t": "Aamu-unityyny", "y": "2015", "m": "kipsi ja lehtikulta", "s": "10 × 16 cm"}, "04": {"t": "Hypnos (ilman siipiä)", "y": "2025", "m": "akryyli kankaalle", "s": "70 × 50 cm"}, "07": {"t": "Illan kynnys", "y": "2025", "m": "akvatinta", "s": "15 × 10 cm"}, "08": {"t": "Saarella", "y": "2025", "m": "akvatinta", "s": "15 × 15 cm"}, "09": {"t": "Veden muisto", "y": "2025", "m": "polymeerigravyyri ja syanotypia", "s": "16,5 × 12 cm"}, "10": {"t": "Nimetön (Syvyys)", "y": "2024", "m": "syanotypia", "s": "60 × 40 cm"}, "11": {"t": "Vedenalainen kohina", "y": "2026", "m": "syanotypia", "s": "40 × 30 cm"}, "12": {"t": "Tapaamispaikka", "y": "2024", "m": "etsaus ja akvatinta", "s": "15 × 10 cm"}, "13": {"t": "Valvojat", "y": "2024", "m": "akryyli kankaalle", "s": "41 × 33 cm"}, "14": {"t": "Kevättähdet", "y": "2025", "m": "akryyli kankaalle", "s": "46 × 38 cm"}, "15": {"t": "Tyynyni: Muotokuva", "y": "2025", "m": "akryyli kankaalle", "s": "60 × 50 cm"}, "16": {"t": "Vieraat aallot tuntevat salaisuuteni", "y": "2025", "m": "polymeerigravyyri", "s": "15 × 10 cm"}, "17": {"t": "Orvokki", "y": "2025", "m": "etsaus, chine-collé", "s": "6 × 4 cm"}, "18": {"t": "Särkynyt sydän", "y": "2026", "m": "akvatinta", "s": "15 × 15 cm"}, "19": {"t": "Linnun hautajaiset", "y": "2026", "m": "öljypastelli, lyijykynä, puuvärit", "s": "40 × 30 cm"}, "20": {"t": "Sedimentit", "y": "2026", "m": "syanotypia", "s": "30 × 20 cm"}, "21": {"t": "Isän saappaat", "y": "2025", "m": "syanotypia, lyijykynä, etsaus ja chine-collé", "s": "56 × 38 cm"}, "22": {"t": "Suihkulähteellä", "y": "2025", "m": "akryyli kankaalle", "s": "80 × 60 cm"}, "23": {"t": "Unen aikana kevät", "y": "2025", "m": "akryyli kankaalle", "s": "170 × 90 cm"}, "24": {"t": "Kylpijät joella", "y": "2024", "m": "akvatinta", "s": "20 × 15 cm"}, "25": {"t": "Tyttö", "y": "2024", "m": "viivasyövytys", "s": "3 × 3 cm"}, "26": {"t": "Venus ja ruusut", "y": "2025", "m": "polymeerigravyyri", "s": "20 × 15 cm"}, "27": {"t": "Auringon sokaisema", "y": "2024", "m": "syanotypia ja akryyli", "s": "15 × 10 cm"}, "28": {"t": "Kesäyö Violanpuistossa", "y": "2026", "m": "akvatinta ja etsaus", "s": "34,5 × 25 cm"}, "29": {"t": "Jättilumme", "y": "2024", "m": "akryyli kankaalle", "s": "90 × 65 cm"}, "30": {"t": "Meren lämmin peitto", "y": "2024", "m": "syanotypia", "s": "70 × 50 cm"}, "31": {"t": "Summer Dream", "y": "2024", "m": "akvatinta ja etsaus", "s": "12 × 12 cm"}, "32": {"t": "Orvokin tanssi", "y": "2025", "m": "öljypastelli paperille", "s": "21 × 15 cm"}};
+const nums=["23","15","13","31","18","07","26","01","12","32","04","22","21","30","10","11","20","16","08","24","25","19","17","03","29","09","02","27","28","14"];
+const works=document.getElementById("works");
+const lang=document.documentElement.lang;let cur=0;
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lb-img"),lbCount=document.getElementById("lb-count");
+const lbStage=lb.querySelector(".lb-stage");const lbCap=document.getElementById("lb-cap");
+function placeCloseButton(){
+ if(!lb.open||!lbImg.naturalWidth)return;
+ const dialogBox=lb.getBoundingClientRect();
+ const box=(lbStage.classList.contains("is-zoomed")?lbStage:lbImg).getBoundingClientRect();
+ lb.style.setProperty("--close-x",`${Math.min(lb.clientWidth-44,box.right-dialogBox.left+4)}px`);
+ lb.style.setProperty("--cap-w",`${Math.round(lbImg.getBoundingClientRect().width)}px`);
+ lb.style.setProperty("--close-y",`${Math.max(4,box.top-dialogBox.top-6)}px`);
+}
+lbImg.addEventListener("load",placeCloseButton);
+new ResizeObserver(placeCloseButton).observe(lbStage);
+function resetZoom(){
+ lbStage.classList.remove("is-zoomed");
+ lbImg.style.removeProperty("width");
+ lbStage.scrollLeft=0;
+ lbStage.scrollTop=0;
+ lbImg.setAttribute("aria-pressed","false");
+ placeCloseButton();
+}
+function toggleZoom(){
+ if(lbStage.classList.contains("is-zoomed")){resetZoom();return}
+ const fittedWidth=lbImg.getBoundingClientRect().width;
+ if(!lbImg.naturalWidth||!fittedWidth)return;
+ lbImg.style.width=`${fittedWidth*2}px`;
+ lbStage.classList.add("is-zoomed");
+ lbStage.scrollLeft=(lbStage.scrollWidth-lbStage.clientWidth)/2;
+ lbStage.scrollTop=(lbStage.scrollHeight-lbStage.clientHeight)/2;
+ lbImg.setAttribute("aria-pressed","true");
+ placeCloseButton();
+}
+lbImg.addEventListener("keydown",e=>{
+ if(e.key==="Enter"||e.key===" "){e.preventDefault();toggleZoom()}
+});
+lbImg.addEventListener("click",toggleZoom);
+function show(i){resetZoom();cur=(i+nums.length)%nums.length;lbImg.src=`/kuvat/teos-${nums[cur]}.jpg`;const w=WORKS[nums[cur]];lbImg.alt=w?w.t:T[lang].alt;lbCap.replaceChildren();if(w){const e=document.createElement("span");e.className="t";e.textContent=[w.t,w.y].filter(Boolean).join(", ");const sp=document.createElement("span");sp.textContent=[w.m,w.s].filter(Boolean).join(" · ");lbCap.append(e,sp)}lbCount.textContent=`${cur+1} / ${nums.length}`}
+works.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;show(+b.dataset.n);lb.showModal()});
+document.getElementById("lb-close").addEventListener("click",()=>lb.close());
+document.getElementById("lb-prev").addEventListener("click",()=>show(cur-1));
+document.getElementById("lb-next").addEventListener("click",()=>show(cur+1));
+lb.addEventListener("keydown",e=>{
+ if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight")return;
+ e.preventDefault();
+ show(cur+(e.key==="ArrowLeft"?-1:1));
+});
+lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("lb-stage"))lb.close()});
+let swipeStart=null;
+lbStage.addEventListener("touchstart",event=>{
+ const touch=event.touches[0];
+ swipeStart=event.touches.length===1&&!lbStage.classList.contains("is-zoomed")
+  ? {id:touch.identifier,x:touch.clientX,y:touch.clientY} : null;
+},{passive:true});
+lbStage.addEventListener("touchcancel",()=>{swipeStart=null});
+lbStage.addEventListener("touchend",event=>{
+ const start=swipeStart;
+ swipeStart=null;
+ if(!start||event.touches.length||lbStage.classList.contains("is-zoomed"))return;
+ const touch=Array.from(event.changedTouches).find(touch=>touch.identifier===start.id);
+ if(!touch)return;
+ const dx=touch.clientX-start.x,dy=touch.clientY-start.y;
+ if(Math.abs(dx)<45||Math.abs(dx)<1.4*Math.abs(dy))return;
+ if(event.cancelable)event.preventDefault();
+ show(cur+(dx<0?1:-1));
+},{passive:false});
+}
+</script>
+</body>
+</html>

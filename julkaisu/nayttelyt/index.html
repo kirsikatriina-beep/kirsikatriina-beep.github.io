@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Näyttelyt ja CV – Kirsi Montell</title>
+<meta name="description" content="Kirsi Montellin yksityis- ja ryhmänäyttelyt sekä koulutus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#161616;--mute:#5E5E5A;--rule:#E2E1DD;--slot:#EEEDEA;--accent:#B4361F;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--ink)} a:hover{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+
+.site{max-width:1440px;margin:0 auto;padding:40px 48px 0;display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+@media(max-width:640px){.site{padding:24px 20px 0;gap:32px}}
+
+aside{flex:1 1 220px;display:flex;flex-direction:column;gap:40px}
+.brand{display:flex;flex-direction:column;gap:8px}
+.name{font-family:"EB Garamond",Georgia,serif;font-size:34px;line-height:1.05;font-weight:400;letter-spacing:0;text-decoration:none;margin:0}
+.role{margin:0;font-size:15px;color:var(--mute)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+nav a{display:flex;align-items:center;min-height:44px;font-size:17px;text-decoration:none}
+nav a[aria-current="page"]{color:var(--accent)}
+.lang{display:flex;gap:4px;font-size:15px}
+.lang a{display:inline-grid;place-items:center;text-decoration:none;min-height:44px;min-width:44px;color:var(--mute)}
+.lang a[aria-current="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:640px){
+  aside{flex-basis:100%;gap:16px}
+  .top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  nav ul{flex-direction:row;flex-wrap:wrap;gap:0 20px}
+}
+
+main{flex:999 1 560px;min-width:0}
+.page{display:flex;flex-direction:column;gap:64px}
+h1.page-title{margin:0;font-family:"EB Garamond",Georgia,serif;font-size:40px;font-weight:400;line-height:1.1}
+h2{margin:0}
+
+.hero{width:auto;max-width:100%;height:auto;max-height:78vh}
+
+.news h2{font-family:"EB Garamond",Georgia,serif;font-size:28px;font-weight:400;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:baseline;padding:20px 0;border-top:1px solid var(--rule)}
+.row:last-of-type{border-bottom:1px solid var(--rule)}
+.row .date{margin:0;flex:0 0 120px;font-size:15px;color:var(--mute)}
+.row .body{flex:1 1 320px;display:flex;flex-direction:column;gap:4px}
+.row .body p{margin:0}
+.row .t{font-family:"EB Garamond",Georgia,serif;font-size:20px}
+.row .s{font-size:15px;color:var(--mute)}
+.more{font-size:15px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+
+.works{columns:3 260px;column-gap:24px}
+.works button{display:block;width:100%;margin:0 0 24px;break-inside:avoid;background:var(--slot)}
+.works img{width:100%;height:auto}
+
+.cv{max-width:880px}
+.list h2{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.list ul{list-style:none;margin:0;padding:0}
+.list li{display:flex;gap:24px;padding:12px 0;border-top:1px solid var(--rule)}
+.list li:last-child{border-bottom:1px solid var(--rule)}
+.list .y{flex:0 0 96px;color:var(--mute)}
+.list .sub{display:block;color:var(--mute);font-size:15px}
+
+.info-grid{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start}
+.portrait{flex:1 1 240px;max-width:320px;width:auto;height:auto}
+.info-text{flex:1 1 360px;min-width:0;max-width:620px;display:flex;flex-direction:column;gap:40px}
+.kicker{margin:0;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.lead{margin:0;font-size:17px;line-height:1.7}
+.contact .y{flex:0 0 120px}
+.contact li{flex-wrap:wrap;gap:4px 24px}
+
+footer{flex:1 1 100%;border-top:1px solid var(--rule);padding:24px 0 40px;display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px;color:var(--mute)}
+footer p{margin:0}
+footer div{display:flex;flex-wrap:wrap;gap:12px 24px}
+
+dialog{border:0;padding:0;max-width:100vw;max-height:100vh;width:100vw;height:100vh;background:rgba(255,255,255,.97)}
+dialog[open]{display:flex;flex-direction:column;justify-content:center}
+.lb-bar{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:8px 20px;font-size:15px;color:var(--mute)}
+.lb-bar button,.lb-nav button{min-height:44px;min-width:44px}
+#lb-close,.lb-nav button{display:grid;place-items:center;color:var(--ink);font-size:0;background:none;border:0;border-radius:0;width:44px;height:44px;padding:0;opacity:.7}
+#lb-close{position:absolute;z-index:1;top:var(--close-y,8px);left:var(--close-x,calc(100% - 64px))}
+#lb-close::before,#lb-close::after{content:"";position:absolute;top:50%;left:50%;width:20px;height:1.5px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg)}
+#lb-close::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.lb-nav button::before{content:"";width:14px;height:14px;border-right:1.5px solid currentColor;border-top:1.5px solid currentColor;transform:translateX(-3px) rotate(45deg)}
+#lb-prev::before{transform:translateX(3px) rotate(-135deg)}
+#lb-close:hover,.lb-nav button:hover{opacity:1;background:none}
+.lb-frame{flex:0 1 auto;display:grid;grid-template-columns:44px minmax(0,1fr) 44px;align-items:center;min-height:0;padding:52px clamp(4px,2vw,20px) 0}
+.lb-stage{grid-area:1/2;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:0;touch-action:pan-y pinch-zoom}
+.lb-stage img{max-width:100%;max-height:calc(100dvh - 170px);object-fit:contain;cursor:zoom-in}
+.lb-stage.is-zoomed{display:block;height:calc(100dvh - 170px);overflow:auto;touch-action:auto;overscroll-behavior:contain}
+.lb-stage.is-zoomed img{display:block;max-width:none;max-height:none;height:auto;margin-inline:auto;cursor:zoom-out}
+.lb-nav{display:contents}
+.lb-cap{margin:0 auto;padding:10px 0 20px;width:var(--cap-w,auto);max-width:calc(100% - 40px);text-align:left;display:flex;flex-direction:column;gap:2px;font:15px/1.45 "DM Sans",system-ui,sans-serif;color:var(--mute)}
+.lb-cap .t{color:var(--ink)}
+.lb-cap:empty{display:none}
+#lb-prev{grid-area:1/1}
+#lb-next{grid-area:1/3}
+em{font-family:"EB Garamond",Georgia,serif;font-size:1.08em}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kirsi Montell">
+<meta property="og:title" content="Näyttelyt ja CV – Kirsi Montell">
+<meta property="og:description" content="Kirsi Montellin yksityis- ja ryhmänäyttelyt sekä koulutus.">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:url" content="https://kirsimontell.com/nayttelyt/">
+<meta property="og:image" content="https://kirsimontell.com/kuvat/teos-05.jpg">
+<meta property="og:image:alt" content="Kirsi Montellin teos">
+<link rel="canonical" href="https://kirsimontell.com/nayttelyt/">
+<link rel="alternate" hreflang="fi" href="https://kirsimontell.com/nayttelyt/">
+<link rel="alternate" hreflang="en" href="https://kirsimontell.com/en/exhibitions/">
+</head>
+<body>
+<div class="site">
+
+<aside>
+  <div class="top">
+    <div class="brand">
+      <a class="name" href="/">Kirsi<br>Montell</a>
+      <p class="role" data-i="role">Kuvataiteilija, Helsinki</p>
+    </div>
+    <div class="lang" role="group" aria-label="Kieli">
+      <a href="/nayttelyt/" aria-current="true">FI</a>
+      <a href="/en/exhibitions/">EN</a>
+    </div>
+  </div>
+  <nav aria-label="Päävalikko">
+    <ul>
+      <li><a href="/teokset/" data-i="navWorks">Teokset</a></li>
+      <li><a href="/nayttelyt/" aria-current="page" data-i="navCv">Näyttelyt ja CV</a></li>
+      <li><a href="/info/" data-i="navInfo">Info ja yhteystiedot</a></li>
+    </ul>
+  </nav>
+</aside>
+
+<main>
+<section class="page cv" id="nayttelyt" aria-labelledby="h-cv">
+    <h1 class="page-title" id="h-cv" data-i="navCv">Näyttelyt ja CV</h1>
+    <section class="list" aria-labelledby="l1"><h2 id="l1" data-i="solos">Yksityisnäyttelyt</h2><ul>
+      <li><span class="y">6/2026</span><span><em>Muistin sedimentit.</em> Hotel Rantapuisto, Helsinki</span></li>
+      <li><span class="y">8/2025</span><span><em>Nukkukaa hitaammin.</em> Galleria Vapaakaupunki, Helsinki</span></li>
+      <li><span class="y">7/2025</span><span><em>Nocturno: Puutarha.</em> Taidegalleria Lakeus, Kauhava</span></li>
+      <li><span class="y">2012</span><span><em>Piilopaikkoja / Hiding Places.</em> Galleria Apila, Seinäjoki</span></li>
+      <li><span class="y">2012</span><span><em>Kotiloita, lokeroita, ikkunoita. (Maalauksia turvallisuudesta ja turvattomuudesta)</em> Galleria Kajo, Rovaniemi</span></li>
+    </ul></section>
+    <section class="list" aria-labelledby="l2"><h2 id="l2" data-i="groups">Ryhmänäyttelyt</h2><ul>
+      <li><span class="y">2026</span><span><em>Siirtymiä/Transitions.</em> Koola Art Space, Helsinki</span></li>
+      <li><span class="y">2025</span><span><em>Perspectives Reimagined.</em> Koola Art Space, Helsinki</span></li>
+      <li><span class="y">2025</span><span><em>SININEN/BLUE.</em> Galleria Toinen Silmä, Helsinki</span></li>
+      <li><span class="y">2025</span><span><em>KITSCH.</em> Galleria Toinen Silmä, Helsinki</span></li>
+      <li><span class="y">2024</span><span><em>Dreams.</em> Finnish Spirit Space, Helsinki</span></li>
+      <li><span class="y">2024</span><span><em>Kesällä kerran.</em> Akvart galleria, Helsinki</span></li>
+      <li><span class="y">2024</span><span><em>L-E-I-K-K-I, Kanneltalon kevätnäyttely.</em> Kanneltalon galleria, Helsinki</span></li>
+      <li><span class="y">2011</span><span><em>Ars Scientia.</em> Lapin yliopisto, Rovaniemi</span></li>
+      <li><span class="y">2011</span><span><em>Mediaa mediasta – Mediapedagogiikan lopputyönäyttely.</em> Galleria Valo, Rovaniemi</span></li>
+    </ul></section>
+    <section class="list" aria-labelledby="l3"><h2 id="l3" data-i="edu">Koulutus</h2><ul>
+      <li><span class="y">2006–2012</span><span><span data-i="ma">Taiteen maisteri, Lapin yliopisto, Rovaniemi</span><span class="sub" data-i="major">Pääaine: Kuvataidekasvatus. Sivuaineet: Kuvataide ja taidehistoria</span></span></li>
+    </ul></section>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Kirsi Montell</p>
+  <div>
+    <a href="mailto:kirsi.montell@gmail.com">kirsi.montell@gmail.com</a>
+    <a href="https://www.instagram.com/kirsi.montell/">Instagram</a>
+  </div>
+</footer>
+
+</div>
+
+</body>
+</html>
