@@ -277,7 +277,8 @@ if(direct){
 document.getElementById("lb-close").addEventListener("click",()=>lb.close());
 document.getElementById("lb-prev").addEventListener("click",()=>show(cur-1));
 document.getElementById("lb-next").addEventListener("click",()=>show(cur+1));
-lb.addEventListener("keydown",e=>{
+document.addEventListener("keydown",e=>{
+ if(!lb.open||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
  if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight")return;
  e.preventDefault();
  show(cur+(e.key==="ArrowLeft"?-1:1));
